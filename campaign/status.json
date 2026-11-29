@@ -1,0 +1,11 @@
+{
+  "campaign_id": "craftly-alpha-100-r11.2-v1",
+  "expected_archives": 100,
+  "produced_archives": 0,
+  "structurally_checked_archives": 0,
+  "independently_reviewed_archives": 0,
+  "reference_complete": false,
+  "status": "bootstrap",
+  "blocker": "No corpus ZIPs have been authored or validated yet.",
+  "updated_at": "2026-11-29"
+}

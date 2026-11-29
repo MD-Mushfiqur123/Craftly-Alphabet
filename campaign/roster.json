@@ -1,0 +1,1211 @@
+{
+  "campaign_id": "craftly-alpha-100-r11.2-v1",
+  "authoring_revision": "r11.2-v21",
+  "source_prompt": "reference/Craftly-Alphabet-R11.2-Corpus-Generator-Prompt-V21.md",
+  "purpose": "100 independent one-archive authoring assignments; this roster is not itself a set of corpus archives.",
+  "slot_count": 100,
+  "cycle": [
+    [
+      "office",
+      "effective-date precedence in a grant amendment"
+    ],
+    [
+      "office",
+      "service-scope dispute in milestone invoicing"
+    ],
+    [
+      "office",
+      "eligibility at a payroll cutoff boundary"
+    ],
+    [
+      "office",
+      "allocation under a constrained liquidity ceiling"
+    ],
+    [
+      "office",
+      "audit reconciliation across ledger and bank statement"
+    ],
+    [
+      "office",
+      "sensitivity to a missing collateral valuation"
+    ],
+    [
+      "office",
+      "tender addendum chronology and bid validity"
+    ],
+    [
+      "office",
+      "tax treatment across a reporting-period boundary"
+    ],
+    [
+      "office",
+      "retroactive workforce policy and leave accrual"
+    ],
+    [
+      "office",
+      "inventory reservation versus fulfilled shipment"
+    ],
+    [
+      "office",
+      "procurement scoring weights and tie-break rule"
+    ],
+    [
+      "office",
+      "loan covenant cure window and notice date"
+    ],
+    [
+      "office",
+      "foreign-exchange conversion timestamp selection"
+    ],
+    [
+      "office",
+      "budget ceiling versus committed expenditure"
+    ],
+    [
+      "office",
+      "supplier rebate recognition and net invoice amount"
+    ],
+    [
+      "office",
+      "service-level credit under partial outage"
+    ],
+    [
+      "office",
+      "board quorum versus delegated approval authority"
+    ],
+    [
+      "office",
+      "conflicting policy versions and supersession"
+    ],
+    [
+      "office",
+      "audit sample projection with missing records"
+    ],
+    [
+      "office",
+      "duplicate payment detection and recovery window"
+    ],
+    [
+      "office",
+      "aggregate credit exposure across connected borrowers"
+    ],
+    [
+      "office",
+      "lease amendment and rent escalation effective date"
+    ],
+    [
+      "office",
+      "revenue recognition at acceptance milestone"
+    ],
+    [
+      "office",
+      "insurance exclusion and notice compliance"
+    ],
+    [
+      "office",
+      "public procurement bid security validity"
+    ],
+    [
+      "office",
+      "project change control and budget re-baseline"
+    ],
+    [
+      "office",
+      "risk limit breach escalation and remediation"
+    ],
+    [
+      "office",
+      "grant disbursement conditions with staged evidence"
+    ],
+    [
+      "office",
+      "records-retention request versus legal hold"
+    ],
+    [
+      "office",
+      "branch cash reconciliation across shift handover"
+    ],
+    [
+      "office",
+      "capital expenditure approval threshold and split orders"
+    ],
+    [
+      "office",
+      "customer refund eligibility and filing deadline"
+    ],
+    [
+      "office",
+      "regulatory return correction and materiality threshold"
+    ],
+    [
+      "office",
+      "supplier delivery damages and force-majeure clause"
+    ],
+    [
+      "discovery",
+      "counterexample to greedy pruning invariant"
+    ],
+    [
+      "discovery",
+      "tight combinatorial bound for constrained packing"
+    ],
+    [
+      "discovery",
+      "algorithmic equivalence under bounded updates"
+    ],
+    [
+      "discovery",
+      "identifiability in a latent mixture with noisy labels"
+    ],
+    [
+      "discovery",
+      "measurement uncertainty propagation in sensor calibration"
+    ],
+    [
+      "discovery",
+      "independent finite proof of a graph property"
+    ],
+    [
+      "discovery",
+      "adversarial input breaking a parser invariant"
+    ],
+    [
+      "discovery",
+      "monotonicity counterexample in deadline scheduling"
+    ],
+    [
+      "discovery",
+      "lower bound for sparse recovery under stated assumptions"
+    ],
+    [
+      "discovery",
+      "stability of a numerical fixed-point iteration"
+    ],
+    [
+      "discovery",
+      "edge case in streaming deduplication"
+    ],
+    [
+      "discovery",
+      "causal identifiability under selection bias"
+    ],
+    [
+      "discovery",
+      "probability calibration drift under distribution shift"
+    ],
+    [
+      "discovery",
+      "graph cut to flow reduction with capacities"
+    ],
+    [
+      "discovery",
+      "finite automaton minimisation witness"
+    ],
+    [
+      "discovery",
+      "integer optimisation relaxation integrality gap"
+    ],
+    [
+      "discovery",
+      "sampling bias in a distributed sensor network"
+    ],
+    [
+      "discovery",
+      "dimensional consistency of a conservation equation"
+    ],
+    [
+      "discovery",
+      "matrix rank identifiability with missing entries"
+    ],
+    [
+      "discovery",
+      "counterexample to greedy bipartite matching"
+    ],
+    [
+      "discovery",
+      "complexity boundary for dynamic programming states"
+    ],
+    [
+      "discovery",
+      "robust estimator breakdown under contamination"
+    ],
+    [
+      "discovery",
+      "numerical conditioning in least-squares reconstruction"
+    ],
+    [
+      "discovery",
+      "Bayesian posterior sensitivity to prior truncation"
+    ],
+    [
+      "discovery",
+      "proof-search truncation counterexample"
+    ],
+    [
+      "discovery",
+      "equivalence of two recurrence-based algorithms"
+    ],
+    [
+      "discovery",
+      "finite-state protocol deadlock witness"
+    ],
+    [
+      "discovery",
+      "error bound for adaptive quadrature"
+    ],
+    [
+      "discovery",
+      "graph colouring bound on a constrained graph"
+    ],
+    [
+      "discovery",
+      "identifiability under missing-not-at-random"
+    ],
+    [
+      "discovery",
+      "randomized algorithm variance bound"
+    ],
+    [
+      "discovery",
+      "differential privacy composition accountant check"
+    ],
+    [
+      "discovery",
+      "multiple-comparison test design under optional stopping"
+    ],
+    [
+      "learning",
+      "unit conversion scale error in mixture concentration"
+    ],
+    [
+      "learning",
+      "inverse-operation misconception in ratio problems"
+    ],
+    [
+      "learning",
+      "misleading mean under skewed assessment scores"
+    ],
+    [
+      "learning",
+      "number-line to algebraic representation transfer"
+    ],
+    [
+      "learning",
+      "boundary case in ordering unlike fractions"
+    ],
+    [
+      "learning",
+      "repairing misconception in proportional reasoning"
+    ],
+    [
+      "learning",
+      "area-perimeter confusion in composite shapes"
+    ],
+    [
+      "learning",
+      "decimal place-value shift in scientific notation"
+    ],
+    [
+      "learning",
+      "negative-integer ordering across zero"
+    ],
+    [
+      "learning",
+      "percentage base-value reversal in discounts"
+    ],
+    [
+      "learning",
+      "speed-distance-time unit mismatch"
+    ],
+    [
+      "learning",
+      "average rate versus mean of rates"
+    ],
+    [
+      "learning",
+      "linear versus multiplicative growth model"
+    ],
+    [
+      "learning",
+      "probability complement misconception in sampling"
+    ],
+    [
+      "learning",
+      "scaled diagram versus actual geometry"
+    ],
+    [
+      "learning",
+      "equivalent fractions and simplest form"
+    ],
+    [
+      "learning",
+      "equation balance with inverse operations"
+    ],
+    [
+      "learning",
+      "ratio table with a missing proportional value"
+    ],
+    [
+      "learning",
+      "volume units and cubic scaling"
+    ],
+    [
+      "learning",
+      "weighted mean versus simple average"
+    ],
+    [
+      "learning",
+      "sample statistic versus population parameter"
+    ],
+    [
+      "learning",
+      "graph slope versus vertical intercept"
+    ],
+    [
+      "learning",
+      "integer sign error in nested expressions"
+    ],
+    [
+      "learning",
+      "factor versus multiple classification"
+    ],
+    [
+      "learning",
+      "elapsed time across midnight boundary"
+    ],
+    [
+      "learning",
+      "Bangla word-problem interpretation and unit"
+    ],
+    [
+      "learning",
+      "chart axis baseline and unit interpretation"
+    ],
+    [
+      "learning",
+      "experimental control versus independent variable"
+    ],
+    [
+      "learning",
+      "energy transformation versus conservation"
+    ],
+    [
+      "learning",
+      "photosynthesis versus cellular respiration contrast"
+    ],
+    [
+      "learning",
+      "mean-median-mode selection under outliers"
+    ],
+    [
+      "learning",
+      "coordinate reflection across axes"
+    ],
+    [
+      "learning",
+      "distributive property in algebraic expansion"
+    ]
+  ],
+  "slots": [
+    {
+      "slot": 0,
+      "slot_id": "CA-001",
+      "track": "office",
+      "family": "effective-date precedence in a grant amendment",
+      "archive_path": "archives/001/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 1,
+      "slot_id": "CA-002",
+      "track": "office",
+      "family": "service-scope dispute in milestone invoicing",
+      "archive_path": "archives/002/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 2,
+      "slot_id": "CA-003",
+      "track": "office",
+      "family": "eligibility at a payroll cutoff boundary",
+      "archive_path": "archives/003/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 3,
+      "slot_id": "CA-004",
+      "track": "office",
+      "family": "allocation under a constrained liquidity ceiling",
+      "archive_path": "archives/004/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 4,
+      "slot_id": "CA-005",
+      "track": "office",
+      "family": "audit reconciliation across ledger and bank statement",
+      "archive_path": "archives/005/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 5,
+      "slot_id": "CA-006",
+      "track": "office",
+      "family": "sensitivity to a missing collateral valuation",
+      "archive_path": "archives/006/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 6,
+      "slot_id": "CA-007",
+      "track": "office",
+      "family": "tender addendum chronology and bid validity",
+      "archive_path": "archives/007/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 7,
+      "slot_id": "CA-008",
+      "track": "office",
+      "family": "tax treatment across a reporting-period boundary",
+      "archive_path": "archives/008/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 8,
+      "slot_id": "CA-009",
+      "track": "office",
+      "family": "retroactive workforce policy and leave accrual",
+      "archive_path": "archives/009/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 9,
+      "slot_id": "CA-010",
+      "track": "office",
+      "family": "inventory reservation versus fulfilled shipment",
+      "archive_path": "archives/010/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 10,
+      "slot_id": "CA-011",
+      "track": "office",
+      "family": "procurement scoring weights and tie-break rule",
+      "archive_path": "archives/011/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 11,
+      "slot_id": "CA-012",
+      "track": "office",
+      "family": "loan covenant cure window and notice date",
+      "archive_path": "archives/012/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 12,
+      "slot_id": "CA-013",
+      "track": "office",
+      "family": "foreign-exchange conversion timestamp selection",
+      "archive_path": "archives/013/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 13,
+      "slot_id": "CA-014",
+      "track": "office",
+      "family": "budget ceiling versus committed expenditure",
+      "archive_path": "archives/014/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 14,
+      "slot_id": "CA-015",
+      "track": "office",
+      "family": "supplier rebate recognition and net invoice amount",
+      "archive_path": "archives/015/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 15,
+      "slot_id": "CA-016",
+      "track": "office",
+      "family": "service-level credit under partial outage",
+      "archive_path": "archives/016/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 16,
+      "slot_id": "CA-017",
+      "track": "office",
+      "family": "board quorum versus delegated approval authority",
+      "archive_path": "archives/017/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 17,
+      "slot_id": "CA-018",
+      "track": "office",
+      "family": "conflicting policy versions and supersession",
+      "archive_path": "archives/018/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 18,
+      "slot_id": "CA-019",
+      "track": "office",
+      "family": "audit sample projection with missing records",
+      "archive_path": "archives/019/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 19,
+      "slot_id": "CA-020",
+      "track": "office",
+      "family": "duplicate payment detection and recovery window",
+      "archive_path": "archives/020/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 20,
+      "slot_id": "CA-021",
+      "track": "office",
+      "family": "aggregate credit exposure across connected borrowers",
+      "archive_path": "archives/021/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 21,
+      "slot_id": "CA-022",
+      "track": "office",
+      "family": "lease amendment and rent escalation effective date",
+      "archive_path": "archives/022/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 22,
+      "slot_id": "CA-023",
+      "track": "office",
+      "family": "revenue recognition at acceptance milestone",
+      "archive_path": "archives/023/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 23,
+      "slot_id": "CA-024",
+      "track": "office",
+      "family": "insurance exclusion and notice compliance",
+      "archive_path": "archives/024/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 24,
+      "slot_id": "CA-025",
+      "track": "office",
+      "family": "public procurement bid security validity",
+      "archive_path": "archives/025/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 25,
+      "slot_id": "CA-026",
+      "track": "office",
+      "family": "project change control and budget re-baseline",
+      "archive_path": "archives/026/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 26,
+      "slot_id": "CA-027",
+      "track": "office",
+      "family": "risk limit breach escalation and remediation",
+      "archive_path": "archives/027/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 27,
+      "slot_id": "CA-028",
+      "track": "office",
+      "family": "grant disbursement conditions with staged evidence",
+      "archive_path": "archives/028/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 28,
+      "slot_id": "CA-029",
+      "track": "office",
+      "family": "records-retention request versus legal hold",
+      "archive_path": "archives/029/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 29,
+      "slot_id": "CA-030",
+      "track": "office",
+      "family": "branch cash reconciliation across shift handover",
+      "archive_path": "archives/030/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 30,
+      "slot_id": "CA-031",
+      "track": "office",
+      "family": "capital expenditure approval threshold and split orders",
+      "archive_path": "archives/031/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 31,
+      "slot_id": "CA-032",
+      "track": "office",
+      "family": "customer refund eligibility and filing deadline",
+      "archive_path": "archives/032/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 32,
+      "slot_id": "CA-033",
+      "track": "office",
+      "family": "regulatory return correction and materiality threshold",
+      "archive_path": "archives/033/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 33,
+      "slot_id": "CA-034",
+      "track": "office",
+      "family": "supplier delivery damages and force-majeure clause",
+      "archive_path": "archives/034/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 34,
+      "slot_id": "CA-035",
+      "track": "discovery",
+      "family": "counterexample to greedy pruning invariant",
+      "archive_path": "archives/035/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 35,
+      "slot_id": "CA-036",
+      "track": "discovery",
+      "family": "tight combinatorial bound for constrained packing",
+      "archive_path": "archives/036/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 36,
+      "slot_id": "CA-037",
+      "track": "discovery",
+      "family": "algorithmic equivalence under bounded updates",
+      "archive_path": "archives/037/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 37,
+      "slot_id": "CA-038",
+      "track": "discovery",
+      "family": "identifiability in a latent mixture with noisy labels",
+      "archive_path": "archives/038/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 38,
+      "slot_id": "CA-039",
+      "track": "discovery",
+      "family": "measurement uncertainty propagation in sensor calibration",
+      "archive_path": "archives/039/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 39,
+      "slot_id": "CA-040",
+      "track": "discovery",
+      "family": "independent finite proof of a graph property",
+      "archive_path": "archives/040/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 40,
+      "slot_id": "CA-041",
+      "track": "discovery",
+      "family": "adversarial input breaking a parser invariant",
+      "archive_path": "archives/041/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 41,
+      "slot_id": "CA-042",
+      "track": "discovery",
+      "family": "monotonicity counterexample in deadline scheduling",
+      "archive_path": "archives/042/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 42,
+      "slot_id": "CA-043",
+      "track": "discovery",
+      "family": "lower bound for sparse recovery under stated assumptions",
+      "archive_path": "archives/043/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 43,
+      "slot_id": "CA-044",
+      "track": "discovery",
+      "family": "stability of a numerical fixed-point iteration",
+      "archive_path": "archives/044/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 44,
+      "slot_id": "CA-045",
+      "track": "discovery",
+      "family": "edge case in streaming deduplication",
+      "archive_path": "archives/045/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 45,
+      "slot_id": "CA-046",
+      "track": "discovery",
+      "family": "causal identifiability under selection bias",
+      "archive_path": "archives/046/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 46,
+      "slot_id": "CA-047",
+      "track": "discovery",
+      "family": "probability calibration drift under distribution shift",
+      "archive_path": "archives/047/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 47,
+      "slot_id": "CA-048",
+      "track": "discovery",
+      "family": "graph cut to flow reduction with capacities",
+      "archive_path": "archives/048/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 48,
+      "slot_id": "CA-049",
+      "track": "discovery",
+      "family": "finite automaton minimisation witness",
+      "archive_path": "archives/049/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 49,
+      "slot_id": "CA-050",
+      "track": "discovery",
+      "family": "integer optimisation relaxation integrality gap",
+      "archive_path": "archives/050/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 50,
+      "slot_id": "CA-051",
+      "track": "discovery",
+      "family": "sampling bias in a distributed sensor network",
+      "archive_path": "archives/051/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 51,
+      "slot_id": "CA-052",
+      "track": "discovery",
+      "family": "dimensional consistency of a conservation equation",
+      "archive_path": "archives/052/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 52,
+      "slot_id": "CA-053",
+      "track": "discovery",
+      "family": "matrix rank identifiability with missing entries",
+      "archive_path": "archives/053/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 53,
+      "slot_id": "CA-054",
+      "track": "discovery",
+      "family": "counterexample to greedy bipartite matching",
+      "archive_path": "archives/054/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 54,
+      "slot_id": "CA-055",
+      "track": "discovery",
+      "family": "complexity boundary for dynamic programming states",
+      "archive_path": "archives/055/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 55,
+      "slot_id": "CA-056",
+      "track": "discovery",
+      "family": "robust estimator breakdown under contamination",
+      "archive_path": "archives/056/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 56,
+      "slot_id": "CA-057",
+      "track": "discovery",
+      "family": "numerical conditioning in least-squares reconstruction",
+      "archive_path": "archives/057/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 57,
+      "slot_id": "CA-058",
+      "track": "discovery",
+      "family": "Bayesian posterior sensitivity to prior truncation",
+      "archive_path": "archives/058/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 58,
+      "slot_id": "CA-059",
+      "track": "discovery",
+      "family": "proof-search truncation counterexample",
+      "archive_path": "archives/059/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 59,
+      "slot_id": "CA-060",
+      "track": "discovery",
+      "family": "equivalence of two recurrence-based algorithms",
+      "archive_path": "archives/060/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 60,
+      "slot_id": "CA-061",
+      "track": "discovery",
+      "family": "finite-state protocol deadlock witness",
+      "archive_path": "archives/061/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 61,
+      "slot_id": "CA-062",
+      "track": "discovery",
+      "family": "error bound for adaptive quadrature",
+      "archive_path": "archives/062/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 62,
+      "slot_id": "CA-063",
+      "track": "discovery",
+      "family": "graph colouring bound on a constrained graph",
+      "archive_path": "archives/063/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 63,
+      "slot_id": "CA-064",
+      "track": "discovery",
+      "family": "identifiability under missing-not-at-random",
+      "archive_path": "archives/064/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 64,
+      "slot_id": "CA-065",
+      "track": "discovery",
+      "family": "randomized algorithm variance bound",
+      "archive_path": "archives/065/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 65,
+      "slot_id": "CA-066",
+      "track": "discovery",
+      "family": "differential privacy composition accountant check",
+      "archive_path": "archives/066/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 66,
+      "slot_id": "CA-067",
+      "track": "discovery",
+      "family": "multiple-comparison test design under optional stopping",
+      "archive_path": "archives/067/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 67,
+      "slot_id": "CA-068",
+      "track": "learning",
+      "family": "unit conversion scale error in mixture concentration",
+      "archive_path": "archives/068/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 68,
+      "slot_id": "CA-069",
+      "track": "learning",
+      "family": "inverse-operation misconception in ratio problems",
+      "archive_path": "archives/069/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 69,
+      "slot_id": "CA-070",
+      "track": "learning",
+      "family": "misleading mean under skewed assessment scores",
+      "archive_path": "archives/070/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 70,
+      "slot_id": "CA-071",
+      "track": "learning",
+      "family": "number-line to algebraic representation transfer",
+      "archive_path": "archives/071/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 71,
+      "slot_id": "CA-072",
+      "track": "learning",
+      "family": "boundary case in ordering unlike fractions",
+      "archive_path": "archives/072/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 72,
+      "slot_id": "CA-073",
+      "track": "learning",
+      "family": "repairing misconception in proportional reasoning",
+      "archive_path": "archives/073/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 73,
+      "slot_id": "CA-074",
+      "track": "learning",
+      "family": "area-perimeter confusion in composite shapes",
+      "archive_path": "archives/074/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 74,
+      "slot_id": "CA-075",
+      "track": "learning",
+      "family": "decimal place-value shift in scientific notation",
+      "archive_path": "archives/075/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 75,
+      "slot_id": "CA-076",
+      "track": "learning",
+      "family": "negative-integer ordering across zero",
+      "archive_path": "archives/076/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 76,
+      "slot_id": "CA-077",
+      "track": "learning",
+      "family": "percentage base-value reversal in discounts",
+      "archive_path": "archives/077/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 77,
+      "slot_id": "CA-078",
+      "track": "learning",
+      "family": "speed-distance-time unit mismatch",
+      "archive_path": "archives/078/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 78,
+      "slot_id": "CA-079",
+      "track": "learning",
+      "family": "average rate versus mean of rates",
+      "archive_path": "archives/079/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 79,
+      "slot_id": "CA-080",
+      "track": "learning",
+      "family": "linear versus multiplicative growth model",
+      "archive_path": "archives/080/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 80,
+      "slot_id": "CA-081",
+      "track": "learning",
+      "family": "probability complement misconception in sampling",
+      "archive_path": "archives/081/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 81,
+      "slot_id": "CA-082",
+      "track": "learning",
+      "family": "scaled diagram versus actual geometry",
+      "archive_path": "archives/082/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 82,
+      "slot_id": "CA-083",
+      "track": "learning",
+      "family": "equivalent fractions and simplest form",
+      "archive_path": "archives/083/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 83,
+      "slot_id": "CA-084",
+      "track": "learning",
+      "family": "equation balance with inverse operations",
+      "archive_path": "archives/084/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 84,
+      "slot_id": "CA-085",
+      "track": "learning",
+      "family": "ratio table with a missing proportional value",
+      "archive_path": "archives/085/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 85,
+      "slot_id": "CA-086",
+      "track": "learning",
+      "family": "volume units and cubic scaling",
+      "archive_path": "archives/086/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 86,
+      "slot_id": "CA-087",
+      "track": "learning",
+      "family": "weighted mean versus simple average",
+      "archive_path": "archives/087/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 87,
+      "slot_id": "CA-088",
+      "track": "learning",
+      "family": "sample statistic versus population parameter",
+      "archive_path": "archives/088/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 88,
+      "slot_id": "CA-089",
+      "track": "learning",
+      "family": "graph slope versus vertical intercept",
+      "archive_path": "archives/089/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 89,
+      "slot_id": "CA-090",
+      "track": "learning",
+      "family": "integer sign error in nested expressions",
+      "archive_path": "archives/090/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 90,
+      "slot_id": "CA-091",
+      "track": "learning",
+      "family": "factor versus multiple classification",
+      "archive_path": "archives/091/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 91,
+      "slot_id": "CA-092",
+      "track": "learning",
+      "family": "elapsed time across midnight boundary",
+      "archive_path": "archives/092/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 92,
+      "slot_id": "CA-093",
+      "track": "learning",
+      "family": "Bangla word-problem interpretation and unit",
+      "archive_path": "archives/093/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 93,
+      "slot_id": "CA-094",
+      "track": "learning",
+      "family": "chart axis baseline and unit interpretation",
+      "archive_path": "archives/094/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 94,
+      "slot_id": "CA-095",
+      "track": "learning",
+      "family": "experimental control versus independent variable",
+      "archive_path": "archives/095/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 95,
+      "slot_id": "CA-096",
+      "track": "learning",
+      "family": "energy transformation versus conservation",
+      "archive_path": "archives/096/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 96,
+      "slot_id": "CA-097",
+      "track": "learning",
+      "family": "photosynthesis versus cellular respiration contrast",
+      "archive_path": "archives/097/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 97,
+      "slot_id": "CA-098",
+      "track": "learning",
+      "family": "mean-median-mode selection under outliers",
+      "archive_path": "archives/098/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 98,
+      "slot_id": "CA-099",
+      "track": "learning",
+      "family": "coordinate reflection across axes",
+      "archive_path": "archives/099/corpus.zip",
+      "state": "planned"
+    },
+    {
+      "slot": 99,
+      "slot_id": "CA-100",
+      "track": "learning",
+      "family": "distributive property in algebraic expansion",
+      "archive_path": "archives/100/corpus.zip",
+      "state": "planned"
+    }
+  ]
+}
