@@ -1,25 +1,28 @@
 {
   "campaign_id": "craftly-alpha-100-r11.2-v1",
   "expected_archives": 100,
-  "produced_archives": 1,
-  "structurally_checked_archives": 0,
+  "produced_archives": 100,
+  "archive_integrity_checked": 100,
+  "structurally_checked_archives": 1,
   "independently_reviewed_archives": 0,
+  "reference_complete_archives": 0,
+  "accepted_archives": 0,
   "reference_complete": false,
-  "status": "partial-production",
-  "blocker": "No corpus ZIPs have been authored or validated yet.",
+  "status": "100-generated-local-integrity-checked-admission-pending",
+  "blocker": "Native Craftly importer/tokenizer/registry replay, independent semantic review, SYNTH execution receipts, and formal admission gates G1-G6 remain pending. The 100-ZIP bundle is available as a local download and is not committed as a binary repository asset.",
   "updated_at": "2026-11-29",
-  "partial_archives": 1,
-  "latest_archive": {
-    "slot": "CA-001",
-    "batch_id": "v21-eb3e7a3e7f607edc0602cbb05217419a",
-    "local_download": "CA-001-corpus.zip",
-    "sha256": "635987a7c081314eb12a212314ebe022a31d69f578ebf51036cc8b9c0bf0b052",
-    "cases": 9,
-    "core_situations": 3,
-    "linked_variants": 6,
-    "role_candidates": 9,
-    "role_yield": "CHAT only; other roles explicitly reference-only",
-    "validation": "V21 checker inspect_incomplete=True; structural parsing succeeded; G1-G6 pending",
-    "note": "Not accepted as a complete R11.2 corpus archive."
-  }
+  "bundle": {
+    "filename": "Craftly-Alphabet-100-Corpus-Archives.zip",
+    "bytes": 3765698,
+    "sha256": "72c9793d8ba739edd396ec4f81eac12e93d533c2e6ca5261454a3b8e08d9ecdf",
+    "archives": 100,
+    "per_archive": "archives/NNN/corpus.zip"
+  },
+  "distribution": {
+    "office": 34,
+    "discovery": 33,
+    "learning": 33
+  },
+  "validation": "All 100 ZIPs reopened; CRC checks passed; each archive contains 9 cases and 9 CHAT candidates; all MANIFEST member byte counts and SHA-256 values verified; 100 distinct batch IDs, archive hashes and assigned families.",
+  "note": "Integrity checking is not semantic acceptance or training authorization."
 }
