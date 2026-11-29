@@ -1,0 +1,43 @@
+{
+  "campaign_id": "craftly-alpha-100-r11.2-v1",
+  "slot": "CA-001",
+  "batch_id": "v21-eb3e7a3e7f607edc0602cbb05217419a",
+  "artifact": "CA-001-corpus.zip",
+  "sha256": "635987a7c081314eb12a212314ebe022a31d69f578ebf51036cc8b9c0bf0b052",
+  "archive_bytes": 35922,
+  "member_count": 32,
+  "cases": 9,
+  "core_situations": 3,
+  "linked_variants": 6,
+  "role_candidates": 9,
+  "role_counts": {
+    "CHAT": 9,
+    "DEMAND": 0,
+    "EXTRACT": 0,
+    "TRACE": 0,
+    "SYNTH": 0
+  },
+  "local_reopen_crc": "passed",
+  "manifest_member_hashes": "passed",
+  "v21_checker": {
+    "mode": "inspect_incomplete",
+    "structural_parse": "passed",
+    "reference_complete": false,
+    "missing": [
+      "G1=pending",
+      "G2=pending",
+      "G3=pending",
+      "G4=pending",
+      "G5=pending",
+      "G6=pending",
+      "reference_complete=false"
+    ]
+  },
+  "explicit_holds": [
+    "No pinned Craftly importer/tokenizer/registry; native replay and token fit pending.",
+    "DEMAND, EXTRACT, TRACE and SYNTH have no admitted role rows.",
+    "No independent semantic/editorial reviewer or rights approval.",
+    "Cross-archive independence not yet testable; only one archive exists."
+  ],
+  "status": "partial; not accepted as a complete corpus"
+}
