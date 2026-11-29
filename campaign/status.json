@@ -8,7 +8,7 @@
   "reference_complete_archives": 0,
   "accepted_archives": 0,
   "reference_complete": false,
-  "status": "100-generated-structurally-inspected-semantic-repair-required",
+  "status": "100-generated-structurally-inspected-semantic-rejection-pending-rebuild",
   "updated_at": "2026-11-29",
   "bundle": {
     "filename": "Craftly-Alphabet-100-Corpus-Archives-V2-REASONED.zip",
@@ -28,30 +28,33 @@
   "transparent_reasoning_audits": 900,
   "gate_status": {
     "G1": "pass",
-    "G2": "pass",
+    "G2": "pass_reference_only",
     "G3": "pending",
     "G4": "pending",
     "G5": "pending",
     "G6": "pending"
   },
   "validation": "All 100 archives passed the V21 reference structural inspection in inspect-incomplete mode. G1 package/hash checks and G2 reference CHAT wire/visibility checks passed with tested negative controls. The outer bundle contains exactly 100 root-level ZIP files and no folders or extra entries.",
-  "blocker": "Semantic repairs required across all 100 archives: claim/dependency closure, valid augmentation controls, family-specific core depth, dual-method/SYNTH execution, and six-dimension editorial audit. Independent review and native importer replay are also outstanding.",
+  "blocker": "The existing V2 archive bundle is structurally readable but semantically defective. All 900 ledgers lack claims and dependency DAGs and all 900 cases lack six-dimension editorial scores. Equivalent, missing-evidence and transfer controls are invalid. Rebuild all case content and rerun V21 checks; native importer replay and independent review remain external prerequisites.",
   "semantic_audit": {
-    "report": "campaign/CA-001-100-semantic-audit.json",
-    "date": "2026-11-29",
-    "exact_v21_inspect_incomplete": "100/100",
-    "exact_v21_normal_complete": "0/100",
-    "ledgers_empty_claims": "900/900",
-    "ledgers_empty_dependencies": "900/900",
-    "editorial_score_sets": "0/900",
-    "duplicate_target_strings": 120,
-    "duplicate_extra_target_rows": 387,
-    "critical_defects": [
-      "equivalent_request changes controlling numeric premises",
-      "missing_evidence retains supposedly missing inputs",
-      "mechanism_transfer mostly remains in the same domain/track",
-      "family-specific mechanisms are often replaced by generic templates"
-    ]
+    "report": "campaign/CA-001-100-deep-audit-report.md",
+    "machine_readable": "campaign/CA-001-100-deep-audit.json",
+    "audit_revision": "v3-deep-reopen-2026-11-29",
+    "source_prompt_sha256": "93e2894c4c2369563c4894714c3df6ade21087cd6c421dd37363d13b52c953f0",
+    "bundle_sha256": "14efffb554d576a49beb321a3da0e9a7286b1da5a63e870a595810ceb6fdee8d",
+    "confirmed_defects": {
+      "empty_claim_ledgers": 900,
+      "empty_dependency_tables": 900,
+      "missing_six_dimension_editorial_scores": 900,
+      "bangla_target_language_mismatch": 125,
+      "nonresponsive_learning_targets": 166,
+      "office_targets_contradicting_labeled_quantities": 9,
+      "equivalent_variants_with_changed_premises": 200,
+      "missing_evidence_variants_retaining_anchor_inputs": 99,
+      "transfer_variants_not_new_domain": 100
+    },
+    "disposition": "REJECT_AS_TRAINING_DATA_PENDING_REPAIR"
   },
-  "training_authorized": false
+  "training_authorized": false,
+  "training_authorized_archives": 0
 }
