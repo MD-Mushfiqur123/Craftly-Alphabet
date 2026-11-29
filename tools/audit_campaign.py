@@ -102,7 +102,7 @@ def main():
             errors.append(f"slot {slot} ({path}): {type(exc).__name__}: {exc}")
 
     repeated_hashes = {h: refs for h, refs in shared_exhibit_hashes.items()
-                       if len({re.search(r"slot (\\d+)", ref).group(1) for ref in refs}) > 1}
+                       if len({re.search(r"slot (\d+)", ref).group(1) for ref in refs}) > 1}
     report = {
         "expected_archives":args.expected,"archives_found":len(found),
         "archives_missing":len(missing),"archives_structurally_complete":len(archive_results),
