@@ -1,0 +1,65 @@
+{
+  "audit_revision": "v3-deep-reopen-2026-11-29",
+  "source_prompt": {
+    "filename": "Craftly-Alphabet-R11.2-Corpus-Generator-Prompt-V21",
+    "sha256": "93e2894c4c2369563c4894714c3df6ade21087cd6c421dd37363d13b52c953f0"
+  },
+  "bundle": {
+    "filename": "Craftly-Alphabet-100-Corpus-Archives-V2-REASONED.zip",
+    "bytes": 4530412,
+    "sha256": "14efffb554d576a49beb321a3da0e9a7286b1da5a63e870a595810ceb6fdee8d",
+    "root_zip_entries": 100,
+    "flat_root_only": true,
+    "crc_checked": true,
+    "unique_inner_archives": 100
+  },
+  "structural": {
+    "archives_inspected": 100,
+    "cases": 900,
+    "chat_rows": 900,
+    "demand_rows": 0,
+    "extract_rows": 0,
+    "trace_rows": 0,
+    "synth_rows": 0,
+    "inspect_incomplete_passes": 100,
+    "normal_complete_passes": 0,
+    "reference_complete": false,
+    "training_authorized": false
+  },
+  "confirmed_defects": {
+    "empty_claim_ledgers": 900,
+    "empty_dependency_tables": 900,
+    "missing_six_dimension_editorial_scores": 900,
+    "bangla_target_language_mismatch": 125,
+    "nonresponsive_learning_targets": 166,
+    "office_targets_contradicting_labeled_quantities": 9,
+    "equivalent_variants_with_changed_premises": 200,
+    "missing_evidence_variants_retaining_anchor_inputs": 99,
+    "transfer_variants_not_new_domain": 100,
+    "repeated_target_strings": 120,
+    "duplicate_extra_target_rows": 387
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass_reference_only",
+    "G3": "pending",
+    "G4": "pending",
+    "G5": "pending",
+    "G6": "pending"
+  },
+  "disposition": "REJECT_AS_TRAINING_DATA_PENDING_REPAIR",
+  "limitations": [
+    "No native Craftly importer/tokenizer/registry replay.",
+    "No admitted SYNTH kernel execution or independent dual-method execution receipts.",
+    "No independent external semantic/editorial review.",
+    "No Craftly rights approval or training authorization."
+  ],
+  "required_work": [
+    "Re-author all 900 cases from their assigned family mechanisms.",
+    "Populate source-linked claims, dispositions, obligations, acyclic dependencies and claim contracts.",
+    "Repair equivalent, decisive-change, placebo, missing-evidence and mechanism-transfer controls.",
+    "Run independent computations and execute every retained SYNTH kernel.",
+    "Record six-dimension editorial scores for every CHAT target.",
+    "Rerun negative controls, cross-archive deduplication and exact V21 final-byte validation."
+  ]
+}
