@@ -1,0 +1,66 @@
+{
+  "audit_revision": "v2-semantic-audit-1",
+  "date": "2026-11-29",
+  "bundle": {
+    "filename": "Craftly-Alphabet-100-Corpus-Archives-V2-REASONED.zip",
+    "bytes": 4530412,
+    "sha256": "14efffb554d576a49beb321a3da0e9a7286b1da5a63e870a595810ceb6fdee8d",
+    "nested_archives": 100,
+    "flat_root_only": true,
+    "all_inner_hashes_unique": true
+  },
+  "structural": {
+    "v21_inspect_incomplete_runs": 100,
+    "v21_normal_complete_runs": 0,
+    "cases": 900,
+    "chat_rows": 900,
+    "role_counts_per_archive": {
+      "CHAT": 9,
+      "DEMAND": 0,
+      "EXTRACT": 0,
+      "SYNTH": 0,
+      "TRACE": 0
+    },
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pending",
+    "G4": "pending",
+    "G5": "pending",
+    "G6": "pending",
+    "reference_complete_archives": 0,
+    "training_authorized_archives": 0
+  },
+  "corpus_quality_findings": {
+    "ledgers_with_empty_claims": 900,
+    "ledgers_with_empty_dependencies": 900,
+    "cases_with_reasoning_audit_object": 900,
+    "cases_with_six_dimension_editorial_scores": 0,
+    "equivalent_request_variants": "Premises changed across the campaign; not valid same-premise equivalence controls.",
+    "missing_evidence_variants": "Supposedly missing inputs remain in the exhibits; hold behavior is not established.",
+    "mechanism_transfer": "Most variants retain the original track/domain template rather than a genuinely new domain/source lineage.",
+    "family_specificity": "Many assigned families are represented by generic templates (office ceiling/rate, discovery lower-bound counterexample, or learning relation without sufficiently labelled quantities).",
+    "cross_archive_exact_target_deduplication": {
+      "distinct_target_strings": 513,
+      "repeated_target_strings": 120,
+      "duplicate_extra_rows": 387
+    }
+  },
+  "required_repairs": [
+    "Re-author family-specific hard/easy/moderate core situations.",
+    "Repair equivalent_request to preserve all controlling premises and answer.",
+    "Repair decisive_change to alter exactly one controlling premise and recompute dependent results.",
+    "Repair placebo to add irrelevant evidence without changing the result.",
+    "Repair missing_evidence to remove indispensable evidence and correctly hold.",
+    "Repair mechanism_transfer with a new domain, source lineage, and a freshly solved instance.",
+    "Complete claim contracts, atom/fact dispositions, dependency closure, and decisive-correction audit.",
+    "Run dual-method calculations and execute every retained SYNTH kernel in a safe sandbox; otherwise keep G4 pending.",
+    "Record six editorial dimensions for every final CHAT target and reconcile each answer with its visible evidence.",
+    "Obtain independent review and native importer/tokenizer replay before acceptance."
+  ],
+  "non_claims": [
+    "No independent external review has been performed.",
+    "No native importer/tokenizer/registry replay has been performed.",
+    "No SYNTH kernels were admitted or executed.",
+    "No archive is accepted or training-authorized."
+  ]
+}
