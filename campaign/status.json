@@ -1,11 +1,25 @@
 {
   "campaign_id": "craftly-alpha-100-r11.2-v1",
   "expected_archives": 100,
-  "produced_archives": 0,
+  "produced_archives": 1,
   "structurally_checked_archives": 0,
   "independently_reviewed_archives": 0,
   "reference_complete": false,
-  "status": "bootstrap",
+  "status": "partial-production",
   "blocker": "No corpus ZIPs have been authored or validated yet.",
-  "updated_at": "2026-11-29"
+  "updated_at": "2026-11-29",
+  "partial_archives": 1,
+  "latest_archive": {
+    "slot": "CA-001",
+    "batch_id": "v21-eb3e7a3e7f607edc0602cbb05217419a",
+    "local_download": "CA-001-corpus.zip",
+    "sha256": "635987a7c081314eb12a212314ebe022a31d69f578ebf51036cc8b9c0bf0b052",
+    "cases": 9,
+    "core_situations": 3,
+    "linked_variants": 6,
+    "role_candidates": 9,
+    "role_yield": "CHAT only; other roles explicitly reference-only",
+    "validation": "V21 checker inspect_incomplete=True; structural parsing succeeded; G1-G6 pending",
+    "note": "Not accepted as a complete R11.2 corpus archive."
+  }
 }
